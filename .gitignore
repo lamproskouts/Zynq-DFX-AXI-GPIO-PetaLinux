@@ -1,0 +1,23 @@
+# Vivado generated files & bitstreams
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.xpr
+*.jou
+*.log
+*.str
+*.bit
+*.bin
+*.ltx
+*.xsa
+.Xil/
+
+# PetaLinux build artifacts
+build/
+images/linux/
+
+# OS files
+.DS_Store
+Thumbs.db
